@@ -1,0 +1,303 @@
+{
+  "product": "ALFA FORM Web Preview (Display + Text)",
+  "version": "1.000",
+  "release": "RC3-web-preview",
+  "built_from_source_commit": "38cf6f60a2c3ffdaf0034c5d694bc42804ab825c",
+  "sources_sha256": {
+    "fonts/variable/ALFAFORMDisplay[wght].ttf": "3ccd1aab5e251ca20da97b3d1931533c2d63b77e7b9173d5637c557fdca5d9ee",
+    "fonts/variable/ALFAFORMText[wght].ttf": "40da6703f9b9c2d862ce3b9a1fb66b5bfe7097e05f74f1c2e81c9fa3391ee1fd"
+  },
+  "profiles": {
+    "site": {
+      "css": "alfa-form-web.css",
+      "files": "core + ext",
+      "use": "Hebrew and English in NFC with every character in core; ext only covers rare characters, without kerning or mark attachment across files"
+    },
+    "full": {
+      "css": "full/alfa-form-web-full.css",
+      "files": "one file per face",
+      "use": "any web content; shaping identical to the full fonts for every web codepoint"
+    }
+  },
+  "kept_scripts": [
+    "DFLT",
+    "latn",
+    "hebr"
+  ],
+  "primary_pair_core_bytes": 122756,
+  "primary_pair_full_bytes": 162916,
+  "excluded_from_web_preview": [
+    "ALFAFORMText-Italic (not part of the Display + Text Web Preview scope)",
+    "Full 1.0 static OTF/TTF desktop/print formats (NO-GO per D-025)",
+    "Greek, Cyrillic, and Arabic scripts (unreviewed upstream scripts)"
+  ],
+  "files": [
+    {
+      "file": "ALFAFORMDisplay-VF-core.woff2",
+      "face": "ALFAFORMDisplay",
+      "family": "ALFA FORM Display",
+      "style": "normal",
+      "subset": "core",
+      "source": "fonts/variable/ALFAFORMDisplay[wght].ttf",
+      "bytes": 64044,
+      "sha256": "f82e1037f8da9085719ddb04d92711e561b3db75c9e6fa57ce7aaa6cd4d0462e",
+      "codepoints": 321,
+      "glyphs": 429,
+      "unicode_range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+0160-0161, U+0178, U+017D-017E, U+0192, U+02C6-02C7, U+02DA, U+02DC, U+034F, U+05B0-05C3, U+05C6-05C7, U+05D0-05EA, U+05F0-05F4, U+2000-2011, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+202A-2030, U+2032-2033, U+2039-203A, U+2044, U+2060, U+2066-2069, U+20AA, U+20AC, U+2122, U+2190-2199, U+2212, U+FEFF",
+      "scripts": [
+        "DFLT",
+        "hebr",
+        "latn"
+      ],
+      "features": [
+        "aalt",
+        "case",
+        "ccmp",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "ordn",
+        "pnum",
+        "rvrn",
+        "sinf",
+        "subs",
+        "sups",
+        "tnum",
+        "zero"
+      ],
+      "axes": [
+        [
+          "wght",
+          300,
+          400,
+          900
+        ]
+      ]
+    },
+    {
+      "file": "ALFAFORMDisplay-VF-ext.woff2",
+      "face": "ALFAFORMDisplay",
+      "family": "ALFA FORM Display",
+      "style": "normal",
+      "subset": "ext",
+      "source": "fonts/variable/ALFAFORMDisplay[wght].ttf",
+      "bytes": 41228,
+      "sha256": "80816d893aeefbbda635b7a21ba70d2b9450460cc5f717308826853247dbe4d6",
+      "codepoints": 237,
+      "glyphs": 341,
+      "unicode_range": "U+0100-0130, U+0132-0151, U+0154-015F, U+0164-0177, U+0179-017C, U+017F, U+01FC-01FF, U+0218-021B, U+0237, U+02BC, U+02D8-02D9, U+02DB, U+02DD, U+0300-0304, U+0306-0308, U+030A-030C, U+0312, U+0326-0328, U+0335, U+0337-0338, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2070, U+2074-2079, U+207D-207E, U+2080-2089, U+208D-208E, U+20AE, U+20B4, U+20B8-20B9, U+20BD, U+2116, U+212E, U+2153-2154, U+215B-215E, U+2202, U+2206, U+220F, U+2211, U+2215, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4B",
+      "scripts": [
+        "DFLT",
+        "hebr",
+        "latn"
+      ],
+      "features": [
+        "aalt",
+        "case",
+        "ccmp",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "rvrn"
+      ],
+      "axes": [
+        [
+          "wght",
+          300,
+          400,
+          900
+        ]
+      ]
+    },
+    {
+      "file": "full/ALFAFORMDisplay-VF.woff2",
+      "face": "ALFAFORMDisplay",
+      "family": "ALFA FORM Display",
+      "style": "normal",
+      "subset": "full",
+      "source": "fonts/variable/ALFAFORMDisplay[wght].ttf",
+      "bytes": 85288,
+      "sha256": "723b32e2f00ba8997ac20446cf9bb74bbbc69e8d2d2dbeeb0cb04bfa994b1347",
+      "codepoints": 558,
+      "glyphs": 646,
+      "unicode_range": "U+0020-007E, U+00A0-0161, U+0164-017F, U+0192, U+01FC-01FF, U+0218-021B, U+0237, U+02BC, U+02C6-02C7, U+02D8-02DD, U+0300-0304, U+0306-0308, U+030A-030C, U+0312, U+0326-0328, U+0335, U+0337-0338, U+034F, U+05B0-05C3, U+05C6-05C7, U+05D0-05EA, U+05F0-05F4, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2000-2011, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+202A-2030, U+2032-2033, U+2039-203A, U+2044, U+2060, U+2066-2069, U+2070, U+2074-2079, U+207D-207E, U+2080-2089, U+208D-208E, U+20AA, U+20AC, U+20AE, U+20B4, U+20B8-20B9, U+20BD, U+2116, U+2122, U+212E, U+2153-2154, U+215B-215E, U+2190-2199, U+2202, U+2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4B, U+FEFF",
+      "scripts": [
+        "DFLT",
+        "hebr",
+        "latn"
+      ],
+      "features": [
+        "aalt",
+        "case",
+        "ccmp",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "ordn",
+        "pnum",
+        "rvrn",
+        "sinf",
+        "subs",
+        "sups",
+        "tnum",
+        "zero"
+      ],
+      "axes": [
+        [
+          "wght",
+          300,
+          400,
+          900
+        ]
+      ]
+    },
+    {
+      "file": "ALFAFORMText-VF-core.woff2",
+      "face": "ALFAFORMText",
+      "family": "ALFA FORM Text",
+      "style": "normal",
+      "subset": "core",
+      "source": "fonts/variable/ALFAFORMText[wght].ttf",
+      "bytes": 58712,
+      "sha256": "1d519c1e0b67cdf9866993f1f125e1c1d814f3f585b174b3d745d4ecc64ef9bd",
+      "codepoints": 321,
+      "glyphs": 429,
+      "unicode_range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+0160-0161, U+0178, U+017D-017E, U+0192, U+02C6-02C7, U+02DA, U+02DC, U+034F, U+05B0-05C3, U+05C6-05C7, U+05D0-05EA, U+05F0-05F4, U+2000-2011, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+202A-2030, U+2032-2033, U+2039-203A, U+2044, U+2060, U+2066-2069, U+20AA, U+20AC, U+2122, U+2190-2199, U+2212, U+FEFF",
+      "scripts": [
+        "DFLT",
+        "hebr",
+        "latn"
+      ],
+      "features": [
+        "aalt",
+        "case",
+        "ccmp",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "ordn",
+        "pnum",
+        "rvrn",
+        "sinf",
+        "subs",
+        "sups",
+        "tnum",
+        "zero"
+      ],
+      "axes": [
+        [
+          "wght",
+          300,
+          400,
+          900
+        ]
+      ]
+    },
+    {
+      "file": "ALFAFORMText-VF-ext.woff2",
+      "face": "ALFAFORMText",
+      "family": "ALFA FORM Text",
+      "style": "normal",
+      "subset": "ext",
+      "source": "fonts/variable/ALFAFORMText[wght].ttf",
+      "bytes": 37452,
+      "sha256": "55fd2a3f3dbb1a5a874500cfe012faa7c489714bb6c855b59c9b6c46405fe7ad",
+      "codepoints": 237,
+      "glyphs": 341,
+      "unicode_range": "U+0100-0130, U+0132-0151, U+0154-015F, U+0164-0177, U+0179-017C, U+017F, U+01FC-01FF, U+0218-021B, U+0237, U+02BC, U+02D8-02D9, U+02DB, U+02DD, U+0300-0304, U+0306-0308, U+030A-030C, U+0312, U+0326-0328, U+0335, U+0337-0338, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2070, U+2074-2079, U+207D-207E, U+2080-2089, U+208D-208E, U+20AE, U+20B4, U+20B8-20B9, U+20BD, U+2116, U+212E, U+2153-2154, U+215B-215E, U+2202, U+2206, U+220F, U+2211, U+2215, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4B",
+      "scripts": [
+        "DFLT",
+        "hebr",
+        "latn"
+      ],
+      "features": [
+        "aalt",
+        "case",
+        "ccmp",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "rvrn"
+      ],
+      "axes": [
+        [
+          "wght",
+          300,
+          400,
+          900
+        ]
+      ]
+    },
+    {
+      "file": "full/ALFAFORMText-VF.woff2",
+      "face": "ALFAFORMText",
+      "family": "ALFA FORM Text",
+      "style": "normal",
+      "subset": "full",
+      "source": "fonts/variable/ALFAFORMText[wght].ttf",
+      "bytes": 77628,
+      "sha256": "5bc05572ce9575f26db5fdb1db00e0d1b5b7d78c72d82b7fbbf0f90ce2c5436d",
+      "codepoints": 558,
+      "glyphs": 646,
+      "unicode_range": "U+0020-007E, U+00A0-0161, U+0164-017F, U+0192, U+01FC-01FF, U+0218-021B, U+0237, U+02BC, U+02C6-02C7, U+02D8-02DD, U+0300-0304, U+0306-0308, U+030A-030C, U+0312, U+0326-0328, U+0335, U+0337-0338, U+034F, U+05B0-05C3, U+05C6-05C7, U+05D0-05EA, U+05F0-05F4, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2000-2011, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+202A-2030, U+2032-2033, U+2039-203A, U+2044, U+2060, U+2066-2069, U+2070, U+2074-2079, U+207D-207E, U+2080-2089, U+208D-208E, U+20AA, U+20AC, U+20AE, U+20B4, U+20B8-20B9, U+20BD, U+2116, U+2122, U+212E, U+2153-2154, U+215B-215E, U+2190-2199, U+2202, U+2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4B, U+FEFF",
+      "scripts": [
+        "DFLT",
+        "hebr",
+        "latn"
+      ],
+      "features": [
+        "aalt",
+        "case",
+        "ccmp",
+        "dlig",
+        "dnom",
+        "frac",
+        "kern",
+        "liga",
+        "locl",
+        "mark",
+        "mkmk",
+        "numr",
+        "ordn",
+        "pnum",
+        "rvrn",
+        "sinf",
+        "subs",
+        "sups",
+        "tnum",
+        "zero"
+      ],
+      "axes": [
+        [
+          "wght",
+          300,
+          400,
+          900
+        ]
+      ]
+    }
+  ],
+  "licence": "SIL Open Font License 1.1 (OFL.txt). Name IDs 0, 13 and 14 are kept in every file."
+}

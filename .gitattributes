@@ -1,0 +1,10 @@
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.zip binary
+OFL.txt text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.py text eol=lf

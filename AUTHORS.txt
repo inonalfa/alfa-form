@@ -1,0 +1,8 @@
+# Official list of copyright holders (see OFL.txt).
+# Upstream Rubik authors (sources/upstream/AUTHORS.txt):
+Hubert & Fischer (hubertfischer.com)
+Meir Sadan (meir@sadan.com)
+Cyreal (contact@cyreal.org)
+
+# ALFA FORM derivative authors:
+The ALFA FORM Project Authors (ALFA AI — https://alfa-ai.co.il/)

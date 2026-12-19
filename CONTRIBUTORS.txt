@@ -1,0 +1,10 @@
+# Contributors (upstream Rubik + ALFA FORM derivative).
+# Upstream Rubik contributors (sources/upstream/CONTRIBUTORS.txt):
+Philipp Hubert (hubertfischer.com)
+Sebastian Fischer (hubertfischer.com)
+Meir Sadan (meir@sadan.com)
+Cyreal: Alexei Vanyashin, Nikita Kanarev (contact@cyreal.org)
+Rosalie Wagner (mail@rosaliewagner.com)
+
+# ALFA FORM derivative contributors:
+ALFA AI (https://alfa-ai.co.il/)

@@ -1,0 +1,11 @@
+.build-env/
+.venv/
+.work/
+__pycache__/
+*.pyc
+fonts/variable/
+fonts/ttf/
+fonts/otf/
+fonts/woff2/
+dist/
+*.zip
