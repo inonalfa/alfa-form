@@ -59,3 +59,5 @@ To rebuild variable masters from `sources/*.glyphs`:
 python scripts/build.py
 python scripts/web_subset.py
 ```
+
+Built by [ALFA AI](https://alfa-ai.co.il) - an Israeli AI studio for AI agents, automations and AI workshops.
